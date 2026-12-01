@@ -46,21 +46,21 @@ I develop statistical and artificial intelligence methods with real-world applic
 <br>Ding S., Zhang Y., **Tian X.**, Guo Y., & Zhao Y.
 <br>*Conference on Neural Information Processing Systems (NeurIPS)*, 2026.
 
-**One Shared Graph, Two Mappings: Bidirectional Graph Autoencoder for Brain Structural and Functional Connectivity**
+**MALM: Learning latent network mediators from paired connectomes**
 <br>**Tian X.**, Zhang Y., Liu P., Ding S., Guo Y., Wang S., Esserman D., & Zhao Y.
 <br>Submitted to *International Conference on Learning Representations (ICLR)*.
 
-**MALM: Learning Latent Network Mediators from Paired Connectomes**
-<br>**Tian X.**, Zhang Y., Liu P., Ding S., Guo Y., Wang S., Esserman D., & Zhao Y.
-<br>Submitted to *International Conference on Learning Representations (ICLR)*.
-
-**Fisher-calibrated multimodal disease-time readouts from clinical snapshots**
+**CALIPER: Multimodal disease staging and velocity estimation from clinical snapshots**
 <br>Zhang Y., Ding S., Guo Y., **Tian X.**, Gu Z., Gao S., & Zhao Y.
 <br>Submitted to *International Conference on Learning Representations (ICLR)*.
 
-**Normative modelling of structural–functional brain backbones across the lifespan**
+**Normative modelling of the human structure–function connectome backbone across life span**
 <br>**Tian X.**, & Zhao Y.
-<br>Work in progress.
+<br>In preparation.
+
+**Data-efficient multi-label learning via adaptive feature acquisition**
+<br>Liu P., Ding S., **Tian X.**, Wang S., & Zhao Y.
+<br>In preparation.
 
 **Workflow closure is not scientific closure in auto-research systems**
 <br>Wang S., **Tian X.**, Liu P., & Zhao Y.
