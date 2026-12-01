@@ -49,17 +49,17 @@ My research develops interpretable artificial intelligence and Bayesian methods 
     <strong class="pub-title">A Bayesian deep learning framework for brain dynamic functional connectivity linked with cognition</strong><br>
     <strong>Tian X.</strong>, Guo Y., Ding S., Zhang Y., Esserman D., &amp; Zhao Y.<br>
     <em>Biometrics</em>, 82(4), ujag174, 2026.<br>
-    <span class="pub-keywords"><span class="pub-tag">Bayesian deep learning</span> <span class="pub-tag">Dynamic functional connectivity</span> <span class="pub-tag">Gaussian processes</span> <span class="pub-tag">Cognition</span></span><br><a href="https://doi.org/10.1093/biomtc/ujag174" target="_blank" rel="noopener noreferrer">[paper]</a> <a href="https://github.com/xt83/bayesian-dynamic-functional-connectivity" target="_blank" rel="noopener noreferrer">[code]</a>
+    <span class="pub-keywords"><span class="pub-tag">Bayesian neural network</span> <span class="pub-tag">Dynamic FC</span> <span class="pub-tag">Gaussian process</span> <span class="pub-tag">Neuroimaging</span> <span class="pub-tag">Stochastic gradient Langevin dynamics</span></span><br><a href="https://doi.org/10.1093/biomtc/ujag174" target="_blank" rel="noopener noreferrer">[paper]</a> <a href="https://github.com/xt83/bayesian-dynamic-functional-connectivity" target="_blank" rel="noopener noreferrer">[code]</a>
   </div>
 </div>
 
 <div class="selected-pub">
   <div class="pub-thumb"><img src="/img/research/backbone.png" alt="Shared backbone graph linking structural and functional connectivity"></div>
   <div class="pub-info">
-    <strong class="pub-title">One Shared Graph, Two Mappings: Bidirectional Graph Autoencoder for Brain Structural and Functional Connectivity</strong><br>
+    <strong class="pub-title">Normative modelling of the human structure–function connectome backbone across life span</strong><br>
     <strong>Tian X.</strong>, Zhang Y., Liu P., Ding S., Guo Y., Wang S., Esserman D., &amp; Zhao Y.<br>
-    Under review, <em>International Conference on Learning Representations (ICLR)</em>.<br>
-    <span class="pub-keywords"><span class="pub-tag">Graph neural networks</span> <span class="pub-tag">Structure–function coupling</span> <span class="pub-tag">Shared latent graph</span> <span class="pub-tag">Brain connectivity</span></span>
+    In preparation.<br>
+    <span class="pub-keywords"><span class="pub-tag">Normative modelling</span> <span class="pub-tag">Structure–function connectome</span> <span class="pub-tag">Individual backbone</span> <span class="pub-tag">Lifespan</span></span>
   </div>
 </div>
 
@@ -69,7 +69,7 @@ My research develops interpretable artificial intelligence and Bayesian methods 
     <strong class="pub-title">Bayesian pathway analysis over brain network mediators for survival data</strong><br>
     <strong>Tian X.</strong>, Li F., Shen L., Esserman D., &amp; Zhao Y.<br>
     <em>Biometrics</em>, 80(4), ujae132, 2024.<br>
-    <span class="pub-keywords"><span class="pub-tag">Bayesian mediation</span> <span class="pub-tag">Brain network mediators</span> <span class="pub-tag">Survival analysis</span> <span class="pub-tag">Imaging genetics</span></span><br><a href="https://doi.org/10.1093/biomtc/ujae132" target="_blank" rel="noopener noreferrer">[paper]</a> <a href="https://github.com/xt83/bayesian-pathway-brain-mediators" target="_blank" rel="noopener noreferrer">[code]</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/instance/11555425/bin/ujae132_supplemental_files.zip" target="_blank" rel="noopener noreferrer">[supp]</a>
+    <span class="pub-keywords"><span class="pub-tag">Accelerated failure time model</span> <span class="pub-tag">Brain connectivity</span> <span class="pub-tag">Imaging genetics</span> <span class="pub-tag">Mediation analysis</span> <span class="pub-tag">Natural indirect effect</span> <span class="pub-tag">Shrinkage and regularization</span></span><br><a href="https://doi.org/10.1093/biomtc/ujae132" target="_blank" rel="noopener noreferrer">[paper]</a> <a href="https://github.com/xt83/bayesian-pathway-brain-mediators" target="_blank" rel="noopener noreferrer">[code]</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/instance/11555425/bin/ujae132_supplemental_files.zip" target="_blank" rel="noopener noreferrer">[supp]</a>
   </div>
 </div>
 
@@ -79,7 +79,7 @@ My research develops interpretable artificial intelligence and Bayesian methods 
     <strong class="pub-title">Bayesian semi-parametric inference for clustered recurrent events with zero inflation and a terminal event</strong><br>
     <strong>Tian X.</strong>, Ciarleglio M., Cai J., Greene E. J., Esserman D., Li F., &amp; Zhao Y.<br>
     <em>Journal of the Royal Statistical Society: Series C</em>, 73(3), 598–620, 2024.<br>
-    <span class="pub-keywords"><span class="pub-tag">Bayesian semiparametrics</span> <span class="pub-tag">Recurrent events</span> <span class="pub-tag">Dirichlet process</span> <span class="pub-tag">Joint modeling</span></span><br><a href="https://doi.org/10.1093/jrsssc/qlae003" target="_blank" rel="noopener noreferrer">[paper]</a> <a href="https://github.com/xt83/Bayesian_semi_parametric_inference_for_clustered_recurrent_event" target="_blank" rel="noopener noreferrer">[code]</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/instance/11271983/bin/qlae003_supplementary_data.pdf" target="_blank" rel="noopener noreferrer">[supp]</a>
+    <span class="pub-keywords"><span class="pub-tag">Accelerated failure time model</span> <span class="pub-tag">Bayesian survival analysis</span> <span class="pub-tag">Dirichlet process</span> <span class="pub-tag">Pragmatic clinical trials</span> <span class="pub-tag">Semi-competing risks</span> <span class="pub-tag">Zero inflation</span></span><br><a href="https://doi.org/10.1093/jrsssc/qlae003" target="_blank" rel="noopener noreferrer">[paper]</a> <a href="https://github.com/xt83/Bayesian_semi_parametric_inference_for_clustered_recurrent_event" target="_blank" rel="noopener noreferrer">[code]</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/instance/11271983/bin/qlae003_supplementary_data.pdf" target="_blank" rel="noopener noreferrer">[supp]</a>
   </div>
 </div>
 
@@ -89,7 +89,7 @@ My research develops interpretable artificial intelligence and Bayesian methods 
     <strong class="pub-title">Bayesian mixed model inference for genetic association under related samples with brain network phenotype</strong><br>
     <strong>Tian X.</strong>†, Wang Y.†, Wang S., Zhao Y., &amp; Zhao Y.<br>
     <em>Biostatistics</em>, 25(4), 1195–1209, 2024.<br>
-    <span class="pub-keywords"><span class="pub-tag">Bayesian mixed models</span> <span class="pub-tag">Genetic association</span> <span class="pub-tag">Related samples</span> <span class="pub-tag">Brain network phenotype</span></span><br><a href="https://doi.org/10.1093/biostatistics/kxae008" target="_blank" rel="noopener noreferrer">[paper]</a> <a href="https://github.com/xt83/Bayesian_mixed_model_inference_for_genetic_association_under_related_samples" target="_blank" rel="noopener noreferrer">[code]</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/instance/11639157/bin/kxae008_supplementary_data.pdf" target="_blank" rel="noopener noreferrer">[supp]</a>
+    <span class="pub-keywords"><span class="pub-tag">Brain connectivity</span> <span class="pub-tag">Genome-wide association studies</span> <span class="pub-tag">Imaging genetics</span> <span class="pub-tag">Mixed effects</span> <span class="pub-tag">Network-response model</span> <span class="pub-tag">Sample relatedness</span></span><br><a href="https://doi.org/10.1093/biostatistics/kxae008" target="_blank" rel="noopener noreferrer">[paper]</a> <a href="https://github.com/xt83/Bayesian_mixed_model_inference_for_genetic_association_under_related_samples" target="_blank" rel="noopener noreferrer">[code]</a> <a href="https://pmc.ncbi.nlm.nih.gov/articles/instance/11639157/bin/kxae008_supplementary_data.pdf" target="_blank" rel="noopener noreferrer">[supp]</a>
   </div>
 </div>
 
