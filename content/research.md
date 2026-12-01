@@ -21,7 +21,7 @@ My research combines the flexibility of modern AI models with the inferential di
     <div class="paper-meta"><span class="paper-venue is-pending">In preparation</span><span class="paper-title">Normative modelling of the human structure–function connectome backbone across life span</span></div>
   </div>
   <div class="paper-card">
-    <div class="paper-thumb"><img src="/img/research/cards/elpac.png" alt="Subtype-specific disease progression trajectories" loading="lazy"></div>
+    <div class="paper-thumb"><img src="/img/research/cards/elpac_trajectories.png" alt="Subtype-specific biomarker trajectories across disease stage" loading="lazy"></div>
     <div class="paper-meta"><span class="paper-venue">NeurIPS, 2026</span><span class="paper-title">ELPAC: Endpoint-anchored latent progression with stage-varying multimodal coordination</span></div>
   </div>
   <div class="paper-card">
