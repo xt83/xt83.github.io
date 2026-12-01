@@ -59,7 +59,7 @@ My research develops interpretable artificial intelligence and Bayesian methods 
     <strong class="pub-title">Normative modelling of the human structure–function connectome backbone across life span</strong><br>
     <strong>Tian X.</strong>, Zhang Y., Liu P., Ding S., Guo Y., Wang S., Esserman D., &amp; Zhao Y.<br>
     In preparation.<br>
-    <span class="pub-keywords"><span class="pub-tag">Normative modelling</span> <span class="pub-tag">Structure–function connectome</span> <span class="pub-tag">Individual backbone</span> <span class="pub-tag">Lifespan</span></span>
+    <span class="pub-keywords"><span class="pub-tag">Normative modelling</span> <span class="pub-tag">Graph neural network autoencoder</span> <span class="pub-tag">Data integration</span> <span class="pub-tag">Multimodality analysis</span></span>
   </div>
 </div>
 
